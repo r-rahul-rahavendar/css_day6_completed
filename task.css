@@ -1,0 +1,41 @@
+.box {
+    height: 100px;
+    width: 100px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50%;
+
+}
+
+#parent{
+    position: relative;
+}
+#a {
+    background-color: red;
+position: absolute;
+z-index: 4;
+left: 110px;
+top: 30px;
+}
+
+#b {
+    background-color: greenyellow;
+position: absolute;
+z-index: 3;
+left: 180px;
+top: 60px;
+}
+
+#c {
+    background-color: blue;
+position: absolute;
+z-index: 2;
+left: 160px;
+}
+
+#d {
+    background-color: rgb(106, 185, 185);
+position: absolute;
+z-index: 1;
+left: 140px;
+top: 90px;
+}
